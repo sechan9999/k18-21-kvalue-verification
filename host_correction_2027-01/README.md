@@ -33,4 +33,4 @@
 | `published_figures_before_after.csv` | 주최 측 보고서와 대시보드에서 바뀌는 수치 |
 | `evidence/` | 개표상황표별 값과 원본 위치 |
 
-계산 스크립트와 자세한 설명은 주최 측 저장소의 [수정 요청 22번](https://github.com/sechan9999/K18to21Election2/pull/22)에 있다. 이 글을 쓴 때에는 주최 측 저장소의 main에 아직 합치지 않았다.
+계산 스크립트와 자세한 설명은 주최 측 저장소의 [수정 요청 22번](https://github.com/sechan9999/K18to21Election2/pull/22)에 있다. 2027-01-01에 주최 측 저장소의 main에 합쳤다.
